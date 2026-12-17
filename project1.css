@@ -80,3 +80,127 @@ select{
    background-position-x: calc(100% - 20px);
    background-position-y: 20px;
 }
+
+/* =================================
+   TYPE2TONE - MOBILE RESPONSIVENESS
+================================= */
+
+/* Basic reset */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Images and videos */
+img, video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Responsive text */
+h1 {
+    font-size: clamp(26px, 5vw, 48px);
+}
+
+h2 {
+    font-size: clamp(22px, 4vw, 36px);
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* Mobile screens */
+@media screen and (max-width: 768px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    .container,
+    .content,
+    .main-container {
+        width: 100%;
+        max-width: 100%;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    img, video {
+        max-width: 100%;
+    }
+
+    button, input, select, textarea {
+        max-width: 100%;
+    }
+
+    button {
+        min-height: 42px;
+    }
+
+    /* Navigation */
+    nav {
+        max-width: 100%;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    /* Responsive sections */
+    .row {
+        flex-wrap: wrap;
+    }
+
+    /* Responsive cards */
+    .cards,
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Tables */
+    table {
+        display: block;
+        max-width: 100%;
+        overflow-x: auto;
+    }
+}
+
+/* Small mobile screens */
+@media screen and (max-width: 480px) {
+
+    h1 {
+        font-size: 27px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    button {
+        width: auto;
+    }
+
+    .container,
+    .content,
+    .main-container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+}
